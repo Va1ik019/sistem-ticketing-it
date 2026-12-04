@@ -58,7 +58,7 @@ git push -u origin main
 
 ## Ссылки
 - Репозиторий: https://github.com/toleapara-design/sistem-ticketing-it
-- Прототип в Figma: https://www.figma.com/design/MOouPvuw8zYoQoN1D9aNHL/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-UI-Libraries?node-id=18-2
+- Прототип в Figma: https://www.figma.com/design/MOouPvuw8zYoQoN1D9aNHL/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-UI-Libraries?node-id=32-8
 - PDF работы: [`report/Studiu_individual_Varianta10.pdf`](report/Studiu_individual_Varianta10.pdf)
 
 ## Демонстрационное приложение
