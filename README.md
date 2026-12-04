@@ -25,14 +25,14 @@
 ## Технологии
 - Документация: Microsoft Word
 - UML-диаграммы: PlantUML
-- Прототип UI: Figma (мини-карточка)
+- Прототип UI: Figma (интерактивный прототип с переходами между пятью экранами)
 - Демонстрационное приложение: Python (стандартная библиотека) + SQLite
 - Версионирование: Git / GitHub
 
 ## Структура репозитория
 | Папка | Содержимое |
 |-------|------------|
-| `report/` | Индивидуальная работа в форматах `.docx` и `.pdf` |
+| `report/` | Индивидуальная работа в форматах `.docx` и `.pdf`, скриншоты этапов загрузки на GitHub (`screenshots/`) |
 | `docs/` | Документ SRS, исходный код UML-диаграмм (`.puml`), команды Git |
 | `diagrams/` | Изображения UML-диаграмм (`Use Case`, `Activity`) |
 | `prototype/` | Прототип интерфейса (HTML) и его скриншот |
@@ -58,7 +58,7 @@ git push -u origin main
 
 ## Ссылки
 - Репозиторий: https://github.com/toleapara-design/sistem-ticketing-it
-- Прототип в Figma: https://www.figma.com/design/MOouPvuw8zYoQoN1D9aNHL/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-UI-Libraries?node-id=32-8
+- Интерактивный прототип в Figma (режим Present): https://www.figma.com/proto/MOouPvuw8zYoQoN1D9aNHL/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-UI-Libraries?node-id=37-2&scaling=min-zoom&content-scaling=fixed&page-id=18%3A2&starting-point-node-id=37%3A2
 - PDF работы: [`report/Studiu_individual_Varianta10.pdf`](report/Studiu_individual_Varianta10.pdf)
 
 ## Демонстрационное приложение
